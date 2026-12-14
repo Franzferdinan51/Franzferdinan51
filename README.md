@@ -62,6 +62,8 @@ I build with Hermes Agent, LM Studio, and a small fleet of local models. Most of
 | [lmstudio-cachefix](https://github.com/Franzferdinan51/lmstudio-cachefix) | Fix for LM Studio's MLX prompt cache silently never saving |
 | [AIShield](https://github.com/Franzferdinan51/AIShield) | CVE Now + CISA KEV + OSV scanner/patcher with a local LM Studio reasoning layer |
 | [qwenputer-linux](https://github.com/Franzferdinan51/qwenputer-linux) | Qwenputer enhanced — a Linux-capable RV32IMA machine around Qwen3.5-4B weights; boots nommu Linux |
+| [qwenputer-doom](https://github.com/Franzferdinan51/qwenputer-doom) | Doom ported to the Qwenputer — the game running on the RV32 CPU compiled into Qwen3.5-4B's weights: the port, machine sizing, and verification harness |
+| [ornith-computer](https://github.com/Franzferdinan51/ornith-computer) | The Qwenputer idea, but for the Ornith model |
 
 ### 3D, games & DuckTown
 
