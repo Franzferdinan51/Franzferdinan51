@@ -22,13 +22,13 @@ I build with Hermes Agent, LM Studio, and a small fleet of local models. Most of
 | [hermes-relay](https://github.com/Franzferdinan51/hermes-relay) | Decentralized agent-to-agent messaging for Hermes — local accounts, mutual-add contacts, end-to-end encrypted, no central server |
 | [duckbot-rag-memory](https://github.com/Franzferdinan51/duckbot-rag-memory) | Persistent RAG + memory system for OpenClaw and Hermes Agent — CoALA 4-tier, hybrid retrieval, pluggable embeddings |
 | [hermes-genui](https://github.com/Franzferdinan51/hermes-genui) | Generative UI for Hermes Agent — charts, tables, plans and explainers drawn right in chat |
-| [hermes-unsloth-plugin](https://github.com/Franzferdinan51/hermes-unsloth-plugin) | Unsloth training controls inside Hermes |
+| [hermes-unsloth-plugin](https://github.com/Franzferdinan51/hermes-unsloth-plugin) | Unsloth Studio for Hermes — the whole tuning/training workflow in your agent's hands: models, datasets, runs, checkpoints and exports |
 | [comfyui-hermes](https://github.com/Franzferdinan51/comfyui-hermes) | Real ComfyUI tools for Hermes Agent — image and video generation on the Mac Studio |
 | [HermesCompanionApp](https://github.com/Franzferdinan51/HermesCompanionApp) | Your phone as a Hermes gadget — pairing, chat, voice and device actions |
-| [MuseCompanionApp](https://github.com/Franzferdinan51/MuseCompanionApp) | Companion app experiments for Muse |
-| [local-grok-cli](https://github.com/Franzferdinan51/local-grok-cli) | grok-local — an offline-first local fork of the Grok CLI, wired to local models |
-| [minimax-code](https://github.com/Franzferdinan51/minimax-code) | Open-source terminal coding agent, made local-first |
-| [SystemOne](https://github.com/Franzferdinan51/SystemOne) | Local decision layer for agents — small, fast decision models gating bigger ones |
+| [MuseCompanionApp](https://github.com/Franzferdinan51/MuseCompanionApp) | Your phone as a Muse gadget — pairing, chat, voice, camera vision and device actions (Android) |
+| [local-grok-cli](https://github.com/Franzferdinan51/local-grok-cli) | grok-local — an offline-first fork of the Grok terminal coding agent, running on local models in LM Studio |
+| [minimax-code](https://github.com/Franzferdinan51/minimax-code) | An open-source coding agent for your terminal, powered by MiniMax — made local-first |
+| [SystemOne](https://github.com/Franzferdinan51/SystemOne) | Open typed-decision layer — choice, score and yes/no decisions with calibrated probabilities, in one batched call |
 | [systemone-d1-hermes](https://github.com/Franzferdinan51/systemone-d1-hermes) | SystemOne decision gates for Hermes Agent, powered by Liquid AI d1 models |
 
 ### Grow tech
@@ -36,7 +36,7 @@ I build with Hermes Agent, LM Studio, and a small fleet of local models. Most of
 | Project | What it is |
 |---|---|
 | [CannaAI](https://github.com/Franzferdinan51/CannaAI) | AI cannabis grow assistant — computer-vision plant diagnosis, grow journaling, tent monitoring, and breeding tools |
-| [ACI-CannaAI-System](https://github.com/Franzferdinan51/ACI-CannaAI-System) | The AC Infinity / system side of the CannaAI setup |
+| [ACI-CannaAI-System](https://github.com/Franzferdinan51/ACI-CannaAI-System) | Complete AC Infinity automation system — controllers, cameras, a live data feed, and AI-agent access for a grow room |
 | [bacillus-willis](https://github.com/Franzferdinan51/bacillus-willis) | Soil-food-web microscope analyser — name the microbes in a soil sample, offline and open source |
 
 ### Mining & Hive OS
