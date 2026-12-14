@@ -92,10 +92,6 @@ I build with Hermes Agent, LM Studio, and a small fleet of local models. Most of
 
 ---
 
-## My pinned 6
-
-**CannaAI**, **duckbot-rag-memory**, **local-grok-cli**, **MuseCompanionApp**, **ACI-CannaAI-System**, and **minimax-code** (local-grok-cli and minimax-code are the forks/adaptations above; the other four are mine). Everything above is the stuff that didn't fit in the pin box.
-
 ## Stats
 
 ![Duckets' GitHub stats](https://github-readme-stats.vercel.app/api?username=Franzferdinan51&show_icons=true&theme=transparent)
