@@ -41,10 +41,10 @@ I build with Hermes Agent, LM Studio, and a small fleet of local models. Most of
 | [CannaAI](https://github.com/Franzferdinan51/CannaAI) | AI cannabis grow assistant — computer-vision plant diagnosis, grow journaling, tent monitoring, and breeding tools |
 | [ACI-CannaAI-System](https://github.com/Franzferdinan51/ACI-CannaAI-System) | Complete AC Infinity automation system — controllers, cameras, a live data feed, and AI-agent access for a grow room |
 | [Canopy](https://github.com/Franzferdinan51/Canopy) | My grow and usage inventory |
-| [CannaAI-App](https://github.com/Franzferdinan51/CannaAI-App) | Phone app based on CannaAI |
-| [CannaAI-Android](https://github.com/Franzferdinan51/CannaAI-Android) | CannaAI, but for Android |
-| [CannaAI-Web-Version](https://github.com/Franzferdinan51/CannaAI-Web-Version) | CannaAI variant for the web |
-| [CannaAI-ChatGPT-Plugin](https://github.com/Franzferdinan51/CannaAI-ChatGPT-Plugin) | CannaAI as a ChatGPT plugin |
+| [CannaAI-App](https://github.com/Franzferdinan51/CannaAI-App) | ⚠️ **Deprecated** — phone app based on CannaAI, superseded by [CannaAI](https://github.com/Franzferdinan51/CannaAI) |
+| [CannaAI-Android](https://github.com/Franzferdinan51/CannaAI-Android) | ⚠️ **Deprecated** — CannaAI, but for Android, superseded by [CannaAI](https://github.com/Franzferdinan51/CannaAI) |
+| [CannaAI-Web-Version](https://github.com/Franzferdinan51/CannaAI-Web-Version) | ⚠️ **Deprecated** — CannaAI variant for the web, superseded by [CannaAI](https://github.com/Franzferdinan51/CannaAI) |
+| [CannaAI-ChatGPT-Plugin](https://github.com/Franzferdinan51/CannaAI-ChatGPT-Plugin) | ⚠️ **Deprecated** — CannaAI as a ChatGPT plugin, superseded by [CannaAI](https://github.com/Franzferdinan51/CannaAI) |
 
 ### Mining & Hive OS
 
