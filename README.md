@@ -94,7 +94,7 @@ I build with Hermes Agent, LM Studio, and a small fleet of local models. Most of
 
 ## My pinned 6
 
-**CannaAI**, **duckbot-rag-memory**, **local-grok-cli**, **MuseCompanionApp**, **ACI-CannaAI-System**, and **minimax-code** (the last two in the forks section above are adaptations/forks, the other four are mine). Everything above is the stuff that didn't fit in the pin box.
+**CannaAI**, **duckbot-rag-memory**, **local-grok-cli**, **MuseCompanionApp**, **ACI-CannaAI-System**, and **minimax-code** (local-grok-cli and minimax-code are the forks/adaptations above; the other four are mine). Everything above is the stuff that didn't fit in the pin box.
 
 ## Stats
 
