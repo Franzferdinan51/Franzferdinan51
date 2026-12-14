@@ -27,6 +27,12 @@ I build with Hermes Agent, LM Studio, and a small fleet of local models. Most of
 | [MuseCompanionApp](https://github.com/Franzferdinan51/MuseCompanionApp) | Your phone as a Muse gadget — pairing, chat, voice, camera vision and device actions (Android) |
 | [SystemOne](https://github.com/Franzferdinan51/SystemOne) | Open typed-decision layer — choice, score and yes/no decisions with calibrated probabilities, in one batched call |
 | [systemone-d1-hermes](https://github.com/Franzferdinan51/systemone-d1-hermes) | SystemOne decision gates for Hermes Agent, powered by local Liquid AI d1 models |
+| [swarm-orchestration](https://github.com/Franzferdinan51/swarm-orchestration) | Multi-agent swarm architecture — roster, doctrine, lane tooling, and the Swarm Watch tree UI |
+| [brain-3d](https://github.com/Franzferdinan51/brain-3d) | Read-only 3D visualizer for duckbot-rag-memory — renders chunks and entities in 3D |
+| [Duckets-Hermes-Skills](https://github.com/Franzferdinan51/Duckets-Hermes-Skills) | Public mirror of my Hermes skills |
+| [HermesDesktopBuddy](https://github.com/Franzferdinan51/HermesDesktopBuddy) | Android companion app for Hermes |
+| [MuseDesktopCompanion](https://github.com/Franzferdinan51/MuseDesktopCompanion) | The Muse companion idea on the desktop (Mac) |
+| [muse-gadget-206](https://github.com/Franzferdinan51/muse-gadget-206) | Muse gadget firmware port for the Waveshare ESP32-S3-Touch-AMOLED-2.06 |
 
 ### Grow tech
 
@@ -34,6 +40,11 @@ I build with Hermes Agent, LM Studio, and a small fleet of local models. Most of
 |---|---|
 | [CannaAI](https://github.com/Franzferdinan51/CannaAI) | AI cannabis grow assistant — computer-vision plant diagnosis, grow journaling, tent monitoring, and breeding tools |
 | [ACI-CannaAI-System](https://github.com/Franzferdinan51/ACI-CannaAI-System) | Complete AC Infinity automation system — controllers, cameras, a live data feed, and AI-agent access for a grow room |
+| [Canopy](https://github.com/Franzferdinan51/Canopy) | My grow and usage inventory |
+| [CannaAI-App](https://github.com/Franzferdinan51/CannaAI-App) | Phone app based on CannaAI |
+| [CannaAI-Android](https://github.com/Franzferdinan51/CannaAI-Android) | CannaAI, but for Android |
+| [CannaAI-Web-Version](https://github.com/Franzferdinan51/CannaAI-Web-Version) | CannaAI variant for the web |
+| [CannaAI-ChatGPT-Plugin](https://github.com/Franzferdinan51/CannaAI-ChatGPT-Plugin) | CannaAI as a ChatGPT plugin |
 
 ### Mining & Hive OS
 
@@ -49,6 +60,8 @@ I build with Hermes Agent, LM Studio, and a small fleet of local models. Most of
 |---|---|
 | [small-model-training-system](https://github.com/Franzferdinan51/small-model-training-system) | Failure-driven training system for small domain models — dataset building, LoRA discipline, benching, and a failure ledger |
 | [lmstudio-cachefix](https://github.com/Franzferdinan51/lmstudio-cachefix) | Fix for LM Studio's MLX prompt cache silently never saving |
+| [AIShield](https://github.com/Franzferdinan51/AIShield) | CVE Now + CISA KEV + OSV scanner/patcher with a local LM Studio reasoning layer |
+| [qwenputer-linux](https://github.com/Franzferdinan51/qwenputer-linux) | Qwenputer enhanced — a Linux-capable RV32IMA machine around Qwen3.5-4B weights; boots nommu Linux |
 
 ### 3D, games & DuckTown
 
@@ -57,6 +70,7 @@ I build with Hermes Agent, LM Studio, and a small fleet of local models. Most of
 | [sceneforge](https://github.com/Franzferdinan51/sceneforge) | Text or image in, explorable Gaussian splat scene out — local app for Apple Silicon |
 | [fivem-companion-mcp](https://github.com/Franzferdinan51/fivem-companion-mcp) | Let an AI agent live in your FiveM server — MCP server + resource giving an agent a companion body and perception |
 | [ducktown-fsd](https://github.com/Franzferdinan51/ducktown-fsd) | FiveM self-driving system for the DuckTown server |
+| [MinecraftAI](https://github.com/Franzferdinan51/MinecraftAI) | DuckBot leads a team of HermesCraft agents playing Minecraft on a local server |
 
 ---
 
@@ -72,6 +86,7 @@ I build with Hermes Agent, LM Studio, and a small fleet of local models. Most of
 | [splash-converter](https://github.com/Franzferdinan51/splash-converter) | [publicExcess/splash-converter](https://github.com/publicExcess/splash-converter) | Brought the fork current with Splash 1.6, added the Inkling-2-Mini family + field notes |
 | [local-grok-cli](https://github.com/Franzferdinan51/local-grok-cli) | SpaceXAI's Grok Build CLI | grok-local — the offline-first version: no xAI login / telemetry, inference defaults to local models in LM Studio |
 | [finetune-inkling-2-mini](https://github.com/Franzferdinan51/finetune-inkling-2-mini) | Migel Tissera's finetune-inkling-2-small skill | Adapted the Inkling 2 Small recipe for Inkling 2 Mini on Tinker, then serving in LM Studio |
+| [ac-infinity-mcp](https://github.com/Franzferdinan51/ac-infinity-mcp) | [ober37/ac-infinity-mcp](https://github.com/ober37/ac-infinity-mcp) | MCP server for AC Infinity grow controllers — my Phase 2 tools, bug fixes, and timeout handling on top |
 
 ---
 
