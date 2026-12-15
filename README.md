@@ -30,6 +30,7 @@ I build with Hermes Agent, LM Studio, and a small fleet of local models. Most of
 | [swarm-orchestration](https://github.com/Franzferdinan51/swarm-orchestration) | Multi-agent swarm architecture — roster, doctrine, lane tooling, and the Swarm Watch tree UI |
 | [brain-3d](https://github.com/Franzferdinan51/brain-3d) | Read-only 3D visualizer for duckbot-rag-memory — renders chunks and entities in 3D |
 | [Duckets-Hermes-Skills](https://github.com/Franzferdinan51/Duckets-Hermes-Skills) | Public mirror of my Hermes skills |
+| [hermes-themes](https://github.com/Franzferdinan51/hermes-themes) | Custom skins for Hermes — theme the Desktop, TUI and CLI with one YAML file (matrix, pond, cannabis) |
 | [HermesDesktopBuddy](https://github.com/Franzferdinan51/HermesDesktopBuddy) | Android companion app for Hermes |
 | [MuseDesktopCompanion](https://github.com/Franzferdinan51/MuseDesktopCompanion) | The Muse companion idea on the desktop (Mac) |
 | [muse-gadget-206](https://github.com/Franzferdinan51/muse-gadget-206) | Muse gadget firmware port for the Waveshare ESP32-S3-Touch-AMOLED-2.06 |
